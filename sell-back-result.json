@@ -1,0 +1,31 @@
+{
+  "startedAt": "2026-12-02T06:30:42.671Z",
+  "operatorId": "0.0.11624851",
+  "before": {
+    "hbar": 994.67595836,
+    "sauce": 568.523437,
+    "associated": true,
+    "evmAddress": "0x1bd6fa74cb705643ab1d053cf3737e34c14bafbc"
+  },
+  "sauceSmallest": "568523437",
+  "minHbarTinybar": "987160999",
+  "approve": {
+    "status": "SKIPPED-ALREADY-APPROVED",
+    "txId": null,
+    "hashscanUrl": null
+  },
+  "sell": {
+    "txId": "0x9c138b56018ae6d61727d390b70ed37ecca97365e267d83ad0eaaa3fbba0a519",
+    "hash": "0x9c138b56018ae6d61727d390b70ed37ecca97365e267d83ad0eaaa3fbba0a519",
+    "status": "SUCCESS",
+    "hashscanUrl": "https://hashscan.io/testnet/transaction/0x9c138b56018ae6d61727d390b70ed37ecca97365e267d83ad0eaaa3fbba0a519"
+  },
+  "after": {
+    "hbar": 1003.17066437,
+    "sauce": 0,
+    "associated": true,
+    "evmAddress": "0x1bd6fa74cb705643ab1d053cf3737e34c14bafbc"
+  },
+  "result": "PASS",
+  "finishedAt": "2026-12-02T06:31:59.891Z"
+}
